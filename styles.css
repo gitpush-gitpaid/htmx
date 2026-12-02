@@ -1,16 +1,32 @@
-body {
+@font-face {
   font-family: 'Rubik';
+  src: url('./assets/fonts/rubik-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: optional;
+}
+
+@font-face {
+  font-family: 'Kolker Brush';
+  src: url('./assets/fonts/kolker-brush-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+body {
+  font-family: 'Rubik', system-ui, sans-serif;
 }
 
 .ceos {
-  font-family: 'Kolker Brush';
+  font-family: 'Kolker Brush', cursive;
   font-size: 50px;
   margin: 0;
   line-height: 1;
 }
 
 .position-title {
-  font-family: 'Kolker Brush';
+  font-family: 'Kolker Brush', cursive;
   font-size: 150px;
   font-size: 60px;
   font-weight: bold;
