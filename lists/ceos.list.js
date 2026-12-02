@@ -1234,4 +1234,5 @@ export const ceoList = [
   'Cowboycodey',
   'faykn_',
   'lambdam_nl',
+  'LambBrainz',
 ];
